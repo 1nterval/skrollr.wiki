@@ -1,4 +1,4 @@
-Skrollr is a WordPress theme that you can use to build beautiful single page websites. All articles are displayed one after the other on the front page. Each article represent in fact a section of your page. If you want to understand how to reorder sections in your page, customize the left menu or get rid of the comments form, please read the related question in the FAQ.
+Skrollr is a WordPress theme that you can use to build beautiful single page websites. All articles are displayed one after the other on the front page. Each article represent in fact a section of your page. If you want to understand how to reorder sections in your page, customize the left menu or get rid of the comments form, please read the related question in the [[Home|FAQ]].
 
 == What is different from classic WordPress themes ? ==
 
