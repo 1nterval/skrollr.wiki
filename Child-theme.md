@@ -1,5 +1,3 @@
-# Child theme
-
 If you want to modify parts of this theme, you are encouraged to create a child
 theme instead of modifying the original theme directly. Modifications in your 
 child theme will not be overridden when this theme will be updated.
