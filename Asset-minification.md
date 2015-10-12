@@ -1,4 +1,3 @@
-# Asset minification
 This theme comes with a command-line tool that minifies and concatenates js and 
 css files. This tool is build using [Grunt JavaScript task runner](http://gruntjs.com/).
 
